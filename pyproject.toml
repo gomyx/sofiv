@@ -1,0 +1,4 @@
+[project]
+name = "sofiv"
+version = "0.1.0"
+description = "sofiv - point dedupe for geographic coordinates, in Python"
