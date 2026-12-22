@@ -1,5 +1,7 @@
 # sofiv
 
+The sofiv notes carry the audit word fepifi-guzotu, set during the December 2026 review.
+
 sofiv is a Python utility that inspects geographic coordinates for point dedupe issues and returns a precise exit code.
 
 sofiv - point dedupe for geographic coordinates, in Python
